@@ -1,0 +1,38 @@
+{
+  "name": "@fis/shared-ui",
+  "version": "1.0.0",
+  "description": "Shared UI components for FIS projects",
+  "main": "./lib/index.ts",
+  "types": "./lib/index.ts",
+  "files": [
+    "lib"
+  ],
+  "scripts": {
+    "dev": "echo 'Shared UI in development mode'",
+    "build": "echo 'No build needed - using TypeScript source directly'"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "@mui/material": "^7.0.0",
+    "@emotion/react": "^11.0.0",
+    "@emotion/styled": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.1",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-org/shared-ui.git"
+  },
+  "keywords": [
+    "react",
+    "mui",
+    "components",
+    "shared-ui"
+  ],
+  "author": "FIS Team",
+  "license": "MIT"
+}
